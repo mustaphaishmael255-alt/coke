@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation Test</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .test-links { margin: 20px 0; }
+    .test-links a { display: block; margin: 10px 0; padding: 10px; background: #f0f0f0; text-decoration: none; }
+    .test-links a:hover { background: #ddd; }
+  </style>
+</head>
+<body>
+  <h1>Navigation Test Page</h1>
+  <p>Click these links to test if navigation works:</p>
+  
+  <div class="test-links">
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="newsletter.html">Newsletter</a>
+    <a href="careers.html">Careers</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  
+  <script>
+    // Add click listeners to test
+    document.querySelectorAll('.test-links a').forEach(link => {
+      link.addEventListener('click', (e) => {
+        console.log('Test link clicked:', e.target.href);
+        alert('Navigating to: ' + e.target.href);
+      });
+    });
+  </script>
+</body>
+</html>

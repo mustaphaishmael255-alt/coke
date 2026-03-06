@@ -1,0 +1,211 @@
+/* --- Premium Footer Layout --- */
+
+/* Hide scrollbars completely */
+::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+* {
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+html {
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+.site-footer {
+    background: linear-gradient(135deg, #4a0000 0%, #7a0000 100%); /* Deep red base */
+    color: #ffffff;
+    padding-top: 4rem;
+}
+
+/* The Grid for the 4 Columns */
+.footer-main {
+    max-width: 1400px; /* Makes it nice and wide */
+    width: 90%;
+    margin: 0 auto; /* Centers the whole footer block */
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr; /* Makes the first and last columns slightly wider */
+    gap: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-logo {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.brand-tagline {
+    font-size: 0.9rem;
+    color: #e0e0e0;
+    margin-bottom: 2.5rem;
+}
+
+/* Vroy.tech Developer Badge */
+.dev-badge {
+    display: inline-flex;
+    flex-direction: column;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 0.8rem 1.2rem;
+    border-radius: 12px;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.dev-badge:hover {
+    background: rgba(0, 0, 0, 0.4);
+    border-color: #fbbf24; /* Yellow hover effect */
+    transform: translateY(-3px);
+}
+
+.badge-text {
+    font-size: 0.75rem;
+    color: #ccc;
+}
+
+.badge-brand {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+/* Headings & Links */
+.footer-heading {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+/* Underline for headings */
+.footer-heading::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 30px;
+    height: 2px;
+    background: #fff;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: #fbbf24; 
+    transform: translateX(5px); /* Gentle slide to the right on hover */
+}
+
+/* Social Circles */
+.footer-socials {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.social-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-circle:hover {
+    background: #fbbf24;
+    color: #1a1a1a;
+    border-color: #fbbf24;
+}
+
+/* Bottom Copyright Bar */
+.footer-bottom {
+    max-width: 1400px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 1.5rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: #ccc;
+}
+
+.footer-legal {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.footer-legal a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-legal a:hover {
+    color: white;
+}
+
+/* Style the SVG to be white by default */
+.social-icon-svg {
+    width: 20px;
+    height: 20px;
+    filter: invert(1); /* Turns it white */
+    transition: all 0.3s ease;
+}
+
+/* When hovering over the circle, turn the SVG dark to contrast with the yellow! */
+.social-circle:hover .social-icon-svg {
+    filter: invert(0.1); /* Turns it dark grey/black */
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+    .footer-main {
+        grid-template-columns: 1fr 1fr; /* Stacks to 2 columns on tablets */
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-main {
+        grid-template-columns: 1fr; /* Stacks vertically on phones */
+        text-align: center;
+    }
+    
+    .footer-heading::after {
+        left: 50%;
+        transform: translateX(-50%); /* Centers the underline on mobile */
+    }
+
+    .footer-socials {
+        justify-content: center;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 1rem;
+        text-align: center;
+    }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navigation Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+    
+    .navbar {
+      display: flex;
+      gap: 20px;
+      position: relative;
+      margin-bottom: 30px;
+    }
+    
+    .navbar a {
+      color: #ccc;
+      text-decoration: none;
+      padding: 10px;
+      transition: color 0.3s;
+    }
+    
+    .navbar a.active {
+      color: white;
+      font-weight: bold;
+    }
+    
+    .navbar a:hover {
+      color: white;
+    }
+    
+    #marker {
+      position: absolute;
+      bottom: 0;
+      height: 2px;
+      background: white;
+      transition: all 0.3s ease;
+    }
+    
+    .test-info {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Navigation Test Page</h1>
+  
+  <nav class="navbar">
+    <a href="index.html" class="active">Home</a>
+    <a href="products.html">Products</a>
+    <a href="newsletter.html">Newsletter</a>
+    <a href="careers.html">Careers</a>
+    <a href="contact.html">Contact</a>
+    <div id="marker"></div>
+  </nav>
+  
+  <div class="test-info">
+    <h2>Navigation Test Results:</h2>
+    <p id="test-status">Testing navigation...</p>
+    <ul>
+      <li>Click on navigation links to test if they work</li>
+      <li>Check if marker moves when hovering</li>
+      <li>Verify active state is highlighted</li>
+    </ul>
+  </div>
+
+  <script>
+    // Simple navigation test
+    document.addEventListener('DOMContentLoaded', function() {
+      const marker = document.getElementById('marker');
+      const navLinks = document.querySelectorAll('.navbar a');
+      const status = document.getElementById('test-status');
+      
+      function setMarkerPosition(link) {
+        const rect = link.getBoundingClientRect();
+        const parentRect = link.parentElement.getBoundingClientRect();
+        
+        marker.style.width = rect.width + 'px';
+        marker.style.left = (rect.left - parentRect.left) + 'px';
+        
+        console.log('Marker positioned:', {
+          width: rect.width,
+          left: rect.left - parentRect.left
+        });
+      }
+      
+      function setInitialMarker() {
+        const activeLink = document.querySelector('.navbar a.active');
+        if (activeLink) {
+          setMarkerPosition(activeLink);
+          status.textContent = '✅ Navigation initialized successfully!';
+        } else {
+          status.textContent = '❌ No active link found';
+        }
+      }
+      
+      // Set initial position
+      setTimeout(setInitialMarker, 100);
+      
+      // Add hover events
+      navLinks.forEach(link => {
+        link.addEventListener('mouseenter', () => setMarkerPosition(link));
+        link.addEventListener('focus', () => setMarkerPosition(link));
+      });
+      
+      // Test click functionality
+      navLinks.forEach(link => {
+        link.addEventListener('click', function(e) {
+          console.log('Link clicked:', this.href);
+          status.textContent = `✅ Link clicked: ${this.textContent}`;
+        });
+      });
+      
+      console.log('Navigation test script loaded');
+    });
+  </script>
+</body>
+</html>

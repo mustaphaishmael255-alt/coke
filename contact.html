@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="Description" content="Contact Coca-Cola - Get in touch with our team for inquiries, support, and more"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="App.js" defer></script>
+  <script src="contact.js" defer></script>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+
+  <link href="reset.css" rel="stylesheet"/>
+  <link href="colors.css" rel="stylesheet"/>
+  <link href="wrapper.css" rel="stylesheet"/>
+  <link href="header.css" rel="stylesheet"/>
+  <link href="content.css" rel="stylesheet"/>
+  <link href="contact.css" rel="stylesheet"/>
+  <link href="sidebar.css" rel="stylesheet"/>
+  <link href="footer.css" rel="stylesheet"/>
+
+  <title>Contact Us - Coca-Cola</title>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <a href='index.html'>
+        <img src="logo.png" alt="logo Coca-Cola" class="logo"/>
+      </a>
+      <div class="toggleMenu" tabindex="0" role="button" aria-label="Toggle menu"></div>
+      <nav class="navbar">
+        <ul>
+          <div id="marker" aria-hidden="true"></div>
+          <li>
+            <a href='index.html'>Home</a>
+          </li>
+          <li>
+            <a href='products.html'>Products</a>
+          </li>
+          <li>
+            <a href='newsletter.html'>Newsletter</a>
+          </li>
+          <li>
+            <a href='careers.html'>Careers</a>
+          </li>
+          <li>
+            <a href='contact.html' class="active">Contact us</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main>
+      <section class="contact-hero">
+        <div class="hero-content">
+          <h1>Get In Touch</h1>
+          <p>We're here to help and answer any questions you may have.</p>
+        </div>
+      </section>
+
+      <section class="contact-content">
+        <div class="contact-grid">
+          <div class="contact-form-section">
+            <h2>Send Us a Message</h2>
+            <form class="contact-form">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <input type="text" id="subject" name="subject" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              
+              <div class="form-group">
+                <button type="submit" class="submit-btn">Send Message</button>
+              </div>
+            </form>
+          </div>
+          
+          <div class="contact-info-section">
+            <h2>Other Ways to Reach Us</h2>
+            
+            <div class="contact-methods">
+              <div class="contact-method">
+                <div class="method-icon">📞</div>
+                <h3>Phone Support</h3>
+                <p>1-800-COKE-COLA</p>
+                <p>Monday-Friday, 9AM-6PM EST</p>
+              </div>
+              
+              <div class="contact-method">
+                <div class="method-icon">📧</div>
+                <h3>Email Support</h3>
+                <p>support@coca-cola.com</p>
+                <p>Response within 24 hours</p>
+              </div>
+              
+              <div class="contact-method">
+                <div class="method-icon">💬</div>
+                <h3>Live Chat</h3>
+                <p>Available on our website</p>
+                <p>Monday-Friday, 9AM-6PM EST</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="faq-section">
+          <h2>Frequently Asked Questions</h2>
+          <div class="faq-container">
+            <div class="faq-item">
+              <button class="faq-question">Where can I buy Coca-Cola products?</button>
+              <div class="faq-answer">
+                <p>Coca-Cola products are available worldwide at supermarkets, convenience stores, restaurants, and through our official website. Use our store locator to find the nearest retailer.</p>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question">How can I work for Coca-Cola?</button>
+              <div class="faq-answer">
+                <p>Visit our careers page to see current job openings and submit your application. We offer various positions across marketing, operations, technology, and more.</p>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question">How do I report a product issue?</button>
+              <div class="faq-answer">
+                <p>For product quality concerns, please call our consumer hotline at 1-800-COKE-COLA or use the contact form above. We take all feedback seriously.</p>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <button class="faq-question">Does Coca-Cola offer tours?</button>
+              <div class="faq-answer">
+                <p>While we don't offer public tours, you can visit World of Coca-Cola in Atlanta, Georgia for an immersive brand experience. Check our website for special events.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <nav class="sidebar">
+      <ul class="socialMedia">
+        <li>
+          <a href='https://github.com/mustaphaishmael255-alt' target="_blank">
+            <img src="github.svg" alt="GitHub link"/>
+          </a>
+        </li>
+        <li>
+          <a href='https://www.linkedin.com/in/ishmael-mustapha-99a923378/' target="_blank">
+            <img src="linkedin.svg" alt="LinkedIn link"/>
+          </a>
+        </li>
+        <li>
+          <a href='https://g.dev/ishmael-dev' target="_blank">
+            <img src="external-link.svg" alt="Google Developer Profile"/>
+          </a>
+        </li>
+        <li>
+          <a href='mailto:mustaphaishmael255@gmail.com'>
+            <img src="mail.svg" alt="Email contact">
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  
+  <!-- Premium Footer -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-col brand-col">
+        <h2 class="footer-logo">Coca-Cola</h2>
+        <p class="brand-tagline">Taste the Feeling - Refreshing the world since 1886</p>
+        
+        <a href="https://vroy.tech" target="_blank" class="dev-badge">
+          <span class="badge-text">Built by Ishmael Mustapha</span>
+          <span class="badge-icon">⚡</span>
+        </a>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">&rsaquo; Home</a></li>
+          <li><a href="products.html">&rsaquo; Products</a></li>
+          <li><a href="newsletter.html">&rsaquo; Newsletter</a></li>
+          <li><a href="careers.html">&rsaquo; Careers</a></li>
+          <li><a href="contact.html">&rsaquo; Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="footer-heading">Products</h4>
+        <ul class="footer-links">
+          <li><a href="#">&rsaquo; Coca-Cola Classic</a></li>
+          <li><a href="#">&rsaquo; Diet Coke</a></li>
+          <li><a href="#">&rsaquo; Coca-Cola Zero</a></li>
+          <li><a href="#">&rsaquo; Flavors</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="footer-heading">Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://github.com/mustaphaishmael255-alt" target="_blank">&rsaquo; GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ishmael-mustapha-99a923378/" target="_blank">&rsaquo; LinkedIn</a></li>
+          <li><a href="https://g.dev/ishmael-dev" target="_blank">&rsaquo; Google Developer</a></li>
+          <li><a href="mailto:mustaphaishmael255@gmail.com">&rsaquo; Email Us</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://github.com/mustaphaishmael255-alt" target="_blank" class="social-circle">
+            <img src="github.svg" alt="GitHub" class="social-icon-svg">
+          </a>
+          <a href="https://www.linkedin.com/in/ishmael-mustapha-99a923378/" target="_blank" class="social-circle">
+            <img src="linkedin.svg" alt="LinkedIn" class="social-icon-svg">
+          </a>
+          <a href="https://g.dev/ishmael-dev" target="_blank" class="social-circle">
+            <img src="external-link.svg" alt="Google Developer" class="social-icon-svg">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        &copy; 2026 Coca-Cola. All rights reserved.
+      </div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

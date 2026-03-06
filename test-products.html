@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test Products</title>
+  <script src="App-final.js" defer></script>
+  <link href="reset.css" rel="stylesheet"/>
+  <link href="colors.css" rel="stylesheet"/>
+  <link href="wrapper.css" rel="stylesheet"/>
+  <link href="header.css" rel="stylesheet"/>
+  <link href="content.css" rel="stylesheet"/>
+  <link href="products.css" rel="stylesheet"/>
+  <link href="sidebar.css" rel="stylesheet"/>
+  <link href="footer.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <a href='index.html'>
+        <img src="logo.png" alt="logo Coca-Cola" class="logo"/>
+      </a>
+      <div class="toggleMenu" tabindex="0" role="button" aria-label="Toggle menu"></div>
+      <nav class="navbar">
+        <ul>
+          <div id="marker" aria-hidden="true"></div>
+          <li>
+            <a href='index.html'>Home</a>
+          </li>
+          <li>
+            <a href='products.html' class="active">Products</a>
+          </li>
+          <li>
+            <a href='newsletter.html'>Newsletter</a>
+          </li>
+          <li>
+            <a href='careers.html'>Careers</a>
+          </li>
+          <li>
+            <a href='contact.html'>Contact us</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    
+    <main>
+      <section class="products-hero">
+        <div class="hero-content">
+          <h1>Our Products</h1>
+          <p>Explore our full range of Coca-Cola beverages, from classic favorites to new innovations.</p>
+        </div>
+      </section>
+
+      <section class="products-showcase">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-category="all">All Products</button>
+          <button class="filter-btn" data-category="classic">Classic</button>
+          <button class="filter-btn" data-category="diet">Diet & Zero</button>
+          <button class="filter-btn" data-category="flavored">Flavored</button>
+        </div>
+        
+        <div class="products-container">
+          <div class="product-card" data-category="classic">
+            <div class="product-image">
+              <img src="coke001.png" alt="Coca-Cola Classic"/>
+            </div>
+            <div class="product-info">
+              <h3>Coca-Cola Classic</h3>
+              <p>The original refreshing taste loved worldwide</p>
+              <div class="product-details">
+                <span class="size">330ml</span>
+                <span class="price">$1.99</span>
+              </div>
+              <button class="add-to-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="sidebar">
+      <ul class="socialMedia">
+        <li>
+          <a href='https://github.com/mustaphaishmael255-alt' target="_blank">
+            <img src="github.svg" alt="GitHub link"/>
+          </a>
+        </li>
+        <li>
+          <a href='https://www.linkedin.com/in/ishmael-mustapha-99a923378/' target="_blank">
+            <img src="linkedin.svg" alt="LinkedIn link"/>
+          </a>
+        </li>
+        <li>
+          <a href='https://g.dev/ishmael-dev' target="_blank">
+            <img src="external-link.svg" alt="Google Developer Profile"/>
+          </a>
+        </li>
+        <li>
+          <a href='mailto:mustaphaishmael255@gmail.com'>
+            <img src="mail.svg" alt="Email contact">
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  
+  <!-- Premium Footer -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-col brand-col">
+        <h2 class="footer-logo">Coca-Cola</h2>
+        <p class="brand-tagline">Taste the Feeling - Refreshing the world since 1886</p>
+        
+        <a href="https://vroy.tech" target="_blank" class="dev-badge">
+          <span class="badge-text">Built by Ishmael Mustapha</span>
+          <span class="badge-icon">⚡</span>
+        </a>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">&rsaquo; Home</a></li>
+          <li><a href="products.html">&rsaquo; Products</a></li>
+          <li><a href="newsletter.html">&rsaquo; Newsletter</a></li>
+          <li><a href="careers.html">&rsaquo; Careers</a></li>
+          <li><a href="contact.html">&rsaquo; Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="footer-heading">Products</h4>
+        <ul class="footer-links">
+          <li><a href="#">&rsaquo; Coca-Cola Classic</a></li>
+          <li><a href="#">&rsaquo; Diet Coke</a></li>
+          <li><a href="#">&rsaquo; Coca-Cola Zero</a></li>
+          <li><a href="#">&rsaquo; Flavors</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4 class="footer-heading">Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://github.com/mustaphaishmael255-alt" target="_blank">&rsaquo; GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ishmael-mustapha-99a923378/" target="_blank">&rsaquo; LinkedIn</a></li>
+          <li><a href="https://g.dev/ishmael-dev" target="_blank">&rsaquo; Google Developer</a></li>
+          <li><a href="mailto:mustaphaishmael255@gmail.com">&rsaquo; Email Us</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://github.com/mustaphaishmael255-alt" target="_blank" class="social-circle">
+            <img src="github.svg" alt="GitHub" class="social-icon-svg">
+          </a>
+          <a href="https://www.linkedin.com/in/ishmael-mustapha-99a923378/" target="_blank" class="social-circle">
+            <img src="linkedin.svg" alt="LinkedIn" class="social-icon-svg">
+          </a>
+          <a href="https://g.dev/ishmael-dev" target="_blank" class="social-circle">
+            <img src="external-link.svg" alt="Google Developer" class="social-icon-svg">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        &copy; 2026 Coca-Cola. All rights reserved.
+      </div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a> | 
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

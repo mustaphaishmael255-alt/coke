@@ -1,0 +1,56 @@
+/* Quick Fix: Prevent horizontal scrollbar */
+html, body {
+    overflow-x: hidden; /* This absolutely kills the horizontal scrollbar */
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* Hide all scrollbars completely */
+::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+* {
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+html {
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* Ensure scrolling still works */
+body {
+    overflow: -moz-scrollbars-none; /* Firefox */
+    scrollbar-width: none; /* Firefox */
+}
+
+.wrapper {
+  width: 100%;
+  overflow-x: hidden;
+  position: relative; /* Helps keep your absolute sidebar in check */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary-color);
+  padding: 50px 40px 0;
+  transition: 0.5s;
+}
+
+.wrapper > *:not(footer) {
+  flex: 1;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media(max-width: 991px) {
+  .wrapper {
+    padding: 40px 20px;
+  }
+}

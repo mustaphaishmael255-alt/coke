@@ -1,0 +1,36 @@
+/* --- Bottom Thumbnails --- */
+.thumbnails {
+    position: absolute;
+    bottom: 40px;
+    left: 5%;
+    display: flex;
+    gap: 25px; /* Space between the cans */
+    list-style: none;
+    z-index: 10;
+}
+
+.thumbnails li img {
+    width: 50px; /* Keeps them small and neat */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.3));
+    opacity: 0.7; /* Slightly faded out by default */
+}
+
+.thumbnails li img:hover,
+.thumbnails li img:focus {
+    transform: translateY(-15px) scale(1.1); /* Jumps up on hover */
+    opacity: 1; /* Fully visible on hover */
+}
+
+/* Mobile Fix for Thumbnails */
+@media (max-width: 991px) {
+    .thumbnails {
+        position: relative;
+        bottom: 0;
+        left: 0;
+        justify-content: center;
+        margin-top: 2rem;
+        padding-bottom: 3rem;
+    }
+}

@@ -1,0 +1,103 @@
+/* --- Home Page Main Content --- */
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+    min-height: calc(100vh - 120px); /* Fills the screen height perfectly */
+}
+
+/* --- Text Section --- */
+.textBox {
+    flex: 1;
+    max-width: 600px;
+    color: #fff;
+    z-index: 2;
+}
+
+.textBox h2 {
+    font-size: 5rem;
+    font-weight: 900;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.textBox p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+    color: #f0f0f0;
+}
+
+/* --- Premium Pill Button --- */
+.textBox a {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: #fff;
+    color: #d60000; /* Coca-Cola Red text */
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 30px; /* Perfectly rounded edges */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.textBox a:hover {
+    background: #fbbf24; /* Matches the yellow accent from your other pages */
+    color: #111;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* --- Image Section --- */
+.imageBox {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 60px; /* Keeps the can away from your sidebar icons */
+}
+
+.imageBox .coke {
+    max-width: 320px; 
+    width: 100%;
+    height: auto;
+    /* Adds a realistic 3D shadow behind the can */
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.5)); 
+    transition: all 0.4s ease;
+}
+
+.imageBox .coke:hover {
+    transform: scale(1.05) rotate(-5deg); /* Playful tilt when hovered */
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 991px) {
+    .content {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 3rem;
+    }
+    
+    .textBox {
+        margin-bottom: 4rem;
+    }
+    
+    .textBox h2 {
+        font-size: 3.5rem;
+    }
+    
+    .imageBox {
+        justify-content: center;
+        padding-right: 0;
+    }
+    
+    .imageBox .coke {
+        max-width: 240px;
+    }
+}

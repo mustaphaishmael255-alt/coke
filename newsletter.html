@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="Description" content="Subscribe to Coca-Cola newsletter for latest updates and offers"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <script src="App.js" defer></script>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+
+  <link href="reset.css" rel="stylesheet"/>
+  <link href="colors.css" rel="stylesheet"/>
+  <link href="wrapper.css" rel="stylesheet"/>
+  <link href="header.css" rel="stylesheet"/>
+  <link href="content.css" rel="stylesheet"/>
+  <link href="newsletter.css" rel="stylesheet"/>
+  <link href="sidebar.css" rel="stylesheet"/>
+  <link href="footer.css" rel="stylesheet"/>
+
+  <title>Newsletter - Coca-Cola</title>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <a href='index.html'>
+        <img src="logo.png" alt="logo Coca-Cola" class="logo"/>
+      </a>
+      <div class="toggleMenu" tabindex="0" role="button" aria-label="Toggle menu"></div>
+      <nav class="navbar">
+        <ul>
+          <div id="marker" aria-hidden="true"></div>
+          <li>
+            <a href='index.html'>Home</a>
+          </li>
+          <li>
+            <a href='products.html'>Products</a>
+          </li>
+          <li>
+            <a href='newsletter.html' class="active">Newsletter</a>
+          </li>
+          <li>
+            <a href='careers.html'>Careers</a>
+          </li>
+          <li>
+            <a href='contact.html'>Contact us</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="newsletter-main">
+      <section class="newsletter-hero">
+        <div class="hero-content">
+          <h1>Stay Refreshed</h1>
+          <p>Subscribe to our newsletter for the latest updates, exclusive offers, and refreshing content delivered to your inbox</p>
+        </div>
+      </section>
+
+      <section class="newsletter-form-section">
+        <div class="form-container">
+          <div class="form-content">
+            <h2>Join Our Community</h2>
+            <p>Get exclusive access to new product launches, special promotions, and Coca-Cola news</p>
+            
+            <form id="newsletterForm" class="newsletter-form">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="birthdate">Birth Date</label>
+                <input type="date" id="birthdate" name="birthdate">
+                <small>Optional: Help us send you birthday surprises!</small>
+              </div>
+              
+              <div class="form-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="terms" name="terms" required>
+                  <span class="checkmark"></span>
+                  I agree to receive marketing communications from Coca-Cola
+                </label>
+              </div>
+              
+              <button type="submit" class="subscribe-btn">Subscribe Now</button>
+            </form>
+          </div>
+          
+          <div class="form-image">
+            <img src="coke001.png" alt="Coca-Cola can">
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter-benefits">
+        <h2>Why Subscribe?</h2>
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">🎁</div>
+            <h3>Exclusive Offers</h3>
+            <p>Get special discounts and promotions available only to subscribers</p>
+          </div>
+          
+          <div class="benefit-card">
+            <div class="benefit-icon">🆕</div>
+            <h3>First Access</h3>
+            <p>Be the first to know about new products and limited editions</p>
+          </div>
+          
+          <div class="benefit-card">
+            <div class="benefit-icon">📰</div>
+            <h3>Latest News</h3>
+            <p>Stay updated with Coca-Cola news, events, and sustainability initiatives</p>
+          </div>
+          
+          <div class="benefit-card">
+            <div class="benefit-icon">🎉</div>
+            <h3>Special Events</h3>
+            <p>Receive invitations to exclusive Coca-Cola events and experiences</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter-stats">
+        <div class="stats-container">
+          <div class="stat-item">
+            <div class="stat-number">2M+</div>
+            <div class="stat-label">Happy Subscribers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">Countries</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number">100+</div>
+            <div class="stat-label">Exclusive Offers/Year</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav class="sidebar">
+      <ul class="socialMedia">
+        <li>
+          <a href='https://github.com/mustaphaishmael255-alt' target="_blank">
+            <img src="github.svg" alt="GitHub link"/>
+          </a>
+        </li>
+        <li>
+          <a href='https://www.linkedin.com/in/ishmael-mustapha-99a923378/' target="_blank">
+            <img src="linkedin.svg" alt="LinkedIn link"/>
+          </a>
+        </li>
+        <li>
+          <a href='https://g.dev/ishmael-dev' target="_blank">
+            <img src="external-link.svg" alt="Google Developer Profile"/>
+          </a>
+        </li>
+        <li>
+          <a href='mailto:mustaphaishmael255@gmail.com'>
+            <img src="mail.svg" alt="Email contact">
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+  
+  <!-- Premium Footer -->
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-col brand-col">
+        <h2 class="footer-logo">Coca-Cola</h2>
+        <p class="brand-tagline">Taste the Feeling - Refreshing the world since 1886</p>
+        
+        <a href="https://vroy.tech" target="_blank" class="dev-badge">
+          <span class="badge-text">Developed by</span>
+          <span class="badge-brand">Vroy.tech &rarr;</span>
+        </a>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">&rsaquo; Home</a></li>
+          <li><a href="products.html">&rsaquo; Products</a></li>
+          <li><a href="newsletter.html">&rsaquo; Newsletter</a></li>
+          <li><a href="careers.html">&rsaquo; Careers</a></li>
+          <li><a href="contact.html">&rsaquo; Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Products</h4>
+        <ul class="footer-links">
+          <li><a href="products.html">&rsaquo; Coca-Cola Classic</a></li>
+          <li><a href="products.html">&rsaquo; Diet Coke</a></li>
+          <li><a href="products.html">&rsaquo; Coke Zero</a></li>
+          <li><a href="products.html">&rsaquo; Cherry Coke</a></li>
+          <li><a href="products.html">&rsaquo; Vanilla Coke</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Connect</h4>
+        <ul class="footer-links">
+          <li><a href="https://github.com/mustaphaishmael255-alt" target="_blank">&rsaquo; GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/ishmael-mustapha-99a923378/" target="_blank">&rsaquo; LinkedIn</a></li>
+          <li><a href="https://g.dev/ishmael-dev" target="_blank">&rsaquo; Google Developer</a></li>
+          <li><a href="mailto:mustaphaishmael255@gmail.com">&rsaquo; Email Us</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a href="https://github.com/mustaphaishmael255-alt" target="_blank" class="social-circle">
+            <img src="github.svg" alt="GitHub" class="social-icon-svg">
+          </a>
+          <a href="https://www.linkedin.com/in/ishmael-mustapha-99a923378/" target="_blank" class="social-circle">
+            <img src="linkedin.svg" alt="LinkedIn" class="social-icon-svg">
+          </a>
+          <a href="https://g.dev/ishmael-dev" target="_blank" class="social-circle">
+            <img src="external-link.svg" alt="Google Developer" class="social-icon-svg">
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        &copy; 2026 Coca-Cola. All rights reserved.
+      </div>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,338 @@
+/* --- Index Page - Nice Navigation CSS --- */
+
+/* Hide scrollbars completely */
+::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Edge */
+}
+
+* {
+    scrollbar-width: none; /* Firefox */
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+html {
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+/* Main wrapper with dark theme and smooth transitions */
+.wrapper {
+    background-color: var(--bg-primary-color);
+    min-height: 100vh;
+    transition: background-color 0.5s ease;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Header with clean, modern navigation */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Logo with subtle animations */
+.logo {
+    max-width: 150px;
+    height: auto;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2);
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.logo:hover {
+    transform: scale(1.05) translateY(-2px);
+    filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));
+}
+
+/* Navigation bar with modern styling */
+.navbar {
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50px;
+    padding: 8px 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+}
+
+.navbar li {
+    position: relative;
+}
+
+/* Navigation links with modern styling */
+.navbar a {
+    display: inline-block;
+    color: var(--font-primary-color);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 12px 20px;
+    border-radius: 8px;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--font-primary-color);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2);
+}
+
+.navbar a:hover {
+    color: var(--font-tertiary-color);
+    background: rgba(251, 191, 36, 0.15);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(251, 191, 36, 0.2);
+}
+
+.navbar a:hover::before {
+    width: 100%;
+    left: 0;
+}
+
+/* Active navigation link with enhanced styling */
+.navbar a.active {
+    color: var(--font-primary-color);
+    background: var(--font-primary-color);
+    box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.3);
+}
+
+.navbar a.active:hover {
+    color: var(--font-tertiary-color);
+    background: rgba(251, 191, 36, 0.25);
+    box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.4);
+}
+
+/* Navigation marker with modern styling */
+.navbar #marker {
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--font-primary-color), var(--font-tertiary-color));
+    border-radius: 2px;
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2);
+    box-shadow: 0 2px 8px rgba(251, 191, 36, 0.4);
+}
+
+/* Hamburger menu with modern styling */
+.toggleMenu {
+    width: 35px;
+    height: 35px;
+    background: var(--font-primary-color);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.toggleMenu::before {
+    content: "☰";
+    font-size: 20px;
+    color: white;
+    transition: transform 0.3s ease;
+}
+
+.toggleMenu:hover {
+    background: var(--font-tertiary-color);
+    transform: scale(1.1);
+    box-shadow: 0 4px 15px rgba(251, 191, 36, 0.3);
+}
+
+.toggleMenu.rotate::before {
+    transform: rotate(90deg);
+}
+
+/* Main content area with improved layout */
+.content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4rem 2rem;
+    gap: 4rem;
+    min-height: 400px;
+    position: relative;
+    overflow-x: hidden; /* Prevent horizontal scrollbar */
+}
+
+/* Text box with enhanced typography */
+.textBox {
+    flex: 1;
+    max-width: 600px;
+    text-align: center;
+    overflow-x: hidden; /* Prevent horizontal scrollbar */
+}
+
+.textBox h2 {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: var(--font-primary-color);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    letter-spacing: 1px;
+}
+
+.textBox span {
+    color: var(--font-tertiary-color);
+    display: block;
+    font-weight: 600;
+}
+
+.textBox p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--font-secondary-color);
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+/* Call to action button with modern styling */
+.textBox a {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--font-primary-color), var(--font-tertiary-color));
+    color: var(--bg-primary-color);
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2);
+    box-shadow: 0 8px 25px rgba(251, 191, 36, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.textBox a::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1));
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2);
+}
+
+.textBox a:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(251, 191, 36, 0.4);
+}
+
+/* Image box with enhanced styling */
+.imageBox {
+    flex: 1;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow-x: hidden; /* Prevent horizontal scrollbar */
+}
+
+.imageBox img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive design */
+@media (max-width: 991px) {
+    .header {
+        padding: 15px 30px;
+        background: transparent;
+        border-bottom: none;
+    }
+    
+    .navbar {
+        background: rgba(0, 0, 0, 0.95);
+        border-radius: 30px;
+        padding: 6px 12px;
+    }
+    
+    .toggleMenu {
+        display: flex;
+        position: fixed;
+        top: 15px;
+        right: 15px;
+        z-index: 1001;
+    }
+    
+    .content {
+        flex-direction: column;
+        padding: 2rem 1rem;
+        gap: 2rem;
+    }
+    
+    .textBox {
+        text-align: center;
+        max-width: 100%;
+    }
+    
+    .textBox h2 {
+        font-size: 2.5rem;
+    }
+    
+    .imageBox {
+        order: -1;
+        max-width: 100%;
+        margin-bottom: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .content {
+        padding: 1rem;
+    }
+    
+    .textBox h2 {
+        font-size: 2rem;
+    }
+    
+    .textBox p {
+        font-size: 1rem;
+    }
+    
+    .imageBox img {
+        max-height: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .textBox h2 {
+        font-size: 1.8rem;
+    }
+    
+    .textBox a {
+        padding: 0.8rem 2rem;
+        font-size: 0.9rem;
+    }
+    
+    .imageBox img {
+        max-height: 250px;
+    }
+}
